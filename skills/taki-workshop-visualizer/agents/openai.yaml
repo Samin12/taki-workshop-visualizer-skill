@@ -1,0 +1,8 @@
+interface:
+  display_name: "Taki Workshop Visualizer"
+  short_description: "Storyboards lessons with generated-image cues"
+  default_prompt: "Use $taki-workshop-visualizer to turn this script into a Why/What/How/Now visual storyboard."
+
+policy:
+  allow_implicit_invocation: true
+

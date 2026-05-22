@@ -1,0 +1,6 @@
+sources/
+.venv/
+generated-images/
+.DS_Store
+*.log
+

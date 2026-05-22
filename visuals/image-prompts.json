@@ -1,0 +1,73 @@
+[
+  {
+    "id": "V01",
+    "filename": "v01-setup-wall.png",
+    "aspect_ratio": "16:9",
+    "prompt": "Create a cinematic editorial image of a small business owner standing in front of a tall wall made of floating setup blocks labeled only with abstract icons, not readable words: servers, memory, video, tools, apps, and code. On the other side of the wall is a bright content studio with a camera, laptop, and finished social posts. The owner looks capable but overwhelmed, holding a notebook and phone. Modern realistic style, soft contrast, clean composition, no brand logos, no dense text, no UI screenshots.",
+    "negative_prompt": "No readable text inside the image, no logos, no distorted hands, no scary dystopian mood, no cluttered cyberpunk interface."
+  },
+  {
+    "id": "V02",
+    "filename": "v02-few-clicks.png",
+    "aspect_ratio": "16:9",
+    "prompt": "Create a polished product-story image of a creator at a desk pressing a single glowing button on a clean laptop interface, while a cloud-based creative studio lights up behind the screen: calendar cards, content thumbnails, video frames, file folders, and app connector symbols as simple abstract shapes. The mood is fast, premium, and approachable. Show the setup wall from the previous scene dissolving into a simple path. No real brand logos, no readable UI text, no screenshots.",
+    "negative_prompt": "No fake app logos, no dense text, no sci-fi robot face, no messy cables, no low-quality stock-photo look."
+  },
+  {
+    "id": "V03",
+    "filename": "v03-hermes-memory.png",
+    "aspect_ratio": "16:9",
+    "prompt": "Create a warm, high-end illustration of an always-on AI creative assistant as a luminous workspace hub, not a humanoid robot. Around the hub are four visual memory shelves: style references, brand colors, app connections, and past content, represented with icons and thumbnails but no readable text. A creator returns to the desk and the workspace already knows the visual language. Cinematic lighting, human-centered, calm, trustworthy, no brand logos.",
+    "negative_prompt": "No humanoid robot, no readable text, no surveillance vibe, no creepy eyes, no branded app icons."
+  },
+  {
+    "id": "V04",
+    "filename": "v04-two-gas-stations.png",
+    "aspect_ratio": "16:9",
+    "prompt": "Create a split-screen cinematic roadside scene. Left side: a cheaper self-serve gas station far down a winding side road with a tired driver studying a complicated map and pumping gas alone. Right side: a clean convenient station directly on the main road where an attendant helps a relaxed driver fill up quickly, with the road continuing toward a sunny destination. Make the contrast clear but not cartoonish. No readable signs, no real fuel brands, no logos.",
+    "negative_prompt": "No brand names, no readable price signs, no exaggerated luxury, no unsafe driving, no text-heavy composition."
+  },
+  {
+    "id": "V05",
+    "filename": "v05-diy-vs-speed.png",
+    "aspect_ratio": "16:9",
+    "prompt": "Create a cinematic image of a forked creative road. One path goes to a workshop bench with open tools, manuals, code pieces, and custom parts, suggesting DIY control. The other path goes to a ready-to-use content studio with lights on and a camera ready, suggesting speed. A creator stands at the fork choosing based on their goal, not fear. Warm daylight, premium editorial style, no readable text or logos.",
+    "negative_prompt": "No labels inside the image, no brand marks, no chaotic clutter, no gloomy mood, no humanoid AI robot."
+  },
+  {
+    "id": "V06",
+    "filename": "v06-content-engine.png",
+    "aspect_ratio": "16:9",
+    "prompt": "Create a clean editorial image of a small business content engine. On the left, a creator publishes short videos and posts from a laptop. In the middle, audience members gather, comment, and save content. On the right, warm customer interactions happen: booking calls, purchases, and referrals represented visually without readable text. Use a flowing path of light connecting the three stages. Modern, optimistic, professional, no logos, no dense text.",
+    "negative_prompt": "No readable platform UI, no social media logos, no fake currency symbols, no crowded infographic text."
+  },
+  {
+    "id": "V07",
+    "filename": "v07-medvi-leverage.png",
+    "aspect_ratio": "16:9",
+    "prompt": "Create a serious editorial image of a solo founder at a command desk coordinating many abstract business functions as floating workstations: marketing, support, analytics, fulfillment, compliance review, and creative production. Use neutral healthcare-adjacent colors without medical claims, pills, syringes, or patient imagery. The founder is small compared with the system of AI-assisted workflows around them. No real company logos, no readable text.",
+    "negative_prompt": "No medical product imagery, no drug packaging, no health claims, no real logos, no fake dashboards with readable numbers, no celebrity likeness."
+  },
+  {
+    "id": "V08",
+    "filename": "v08-one-operator-many-agents.png",
+    "aspect_ratio": "16:9",
+    "prompt": "Create a cinematic scene of one calm operator in a creative control room directing a constellation of specialized AI workstations. Each workstation is represented as a non-human tool station: editor timeline, research board, customer inbox, ad creative wall, analytics console, and publishing calendar. The operator is focused, not overwhelmed. Premium startup documentary style, realistic lighting, no robot people, no readable text, no logos.",
+    "negative_prompt": "No humanoid robots, no superhero pose, no fake brand logos, no dense UI text, no chaotic sci-fi clutter."
+  },
+  {
+    "id": "V09",
+    "filename": "v09-package-service.png",
+    "aspect_ratio": "16:9",
+    "prompt": "Create a warm business scene of a creator-consultant helping a local business owner set up an AI content workflow on a large screen. The screen shows abstract modules for memory, apps, content, and publishing as simple shapes without readable text. The mood is practical and empowering, like a hands-on workshop. Use natural light, real people, no brand logos, no dense UI.",
+    "negative_prompt": "No readable UI text, no logos, no exaggerated corporate boardroom, no robots, no fake certificates."
+  },
+  {
+    "id": "V10",
+    "filename": "v10-setup-transition.png",
+    "aspect_ratio": "16:9",
+    "prompt": "Create a clean cinematic transition image of a desk prepared for a guided setup: laptop open, notebook with blank checklist lines, phone on stand, camera ready, and a clear path of small glowing steps leading from the desk into a finished content studio. No readable text, no logos, crisp practical mood, modern creator workspace.",
+    "negative_prompt": "No readable checklist text, no brand logos, no clutter, no fantasy UI, no humanoid robot."
+  }
+]
+
